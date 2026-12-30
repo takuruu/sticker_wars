@@ -50,15 +50,15 @@ Fülle die Spalte **„Festlegung“** in den folgenden Tabellen aus. Die Spalte
 
 ### 4.1 Rahmen des Vertical Slice
 
-| Feld | Diskussionsvorschlag | Festlegung |
-|---|---|---|
-| Stadtteil | Kleines Stadtzentrum | offen |
-| Umfang | Ein Platz, zwei Straßen und etwa fünf bis acht Gebäude | offen |
-| Flächentyp | Ebene, rechteckige Flächen mit stabiler ID | offen |
-| Rastergröße | 25 cm × 25 cm pro Zelle | offen |
-| Abdeckungs-Meilensteine | 25 %, 50 %, 75 % und 100 % | offen |
-| Abschlussbedingung | Stadtteil ab 100 % erfasster Sticker-Fläche abgeschlossen; alternative Schwelle diskutieren | offen |
-| Performance-Ziel | Zunächst am ersten Graybox-Level messen; konkretes Ziel spätestens in Schritt 6 festlegen | offen |
+| Feld  | Festlegung |
+|---|---|
+| Stadtteil | Kleines Stadtzentrum | Kleines Stadtzentrum |
+| Umfang | Ein Platz, zwei Straßen und etwa fünf bis acht Gebäude |
+| Flächentyp | Ebene, rechteckige Flächen mit stabiler ID, zylinderförmige Flächen, wie Masten oder Säulen|
+| Rastergröße | 10 cm x 10 cm |
+| Abdeckungs-Meilensteine | 25 %, 50 %, 75 % und 100 % |
+| Abschlussbedingung | Stadtteil ab 100 % erfasster Sticker-Fläche abgeschlossen|
+| Performance-Ziel | Zunächst am ersten Graybox-Level messen; konkretes Ziel spätestens in Schritt 6 festlegen | 
 
 ### 4.2 Economy – Startwerte
 
