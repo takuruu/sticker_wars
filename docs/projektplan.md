@@ -64,18 +64,17 @@ Fülle die Spalte **„Festlegung“** in den folgenden Tabellen aus. Die Spalte
 
 **Alle Zahlen in dieser Tabelle sind Diskussionsvorschläge für Version 0.1, keine finale Balance.**
 
-| Feld | Diskussionsvorschlag | Festlegung |
-|---|---|---|
-| Startpunkte | 0 Punkte | offen |
+| Feld  | Festlegung |
+|---|---|
+| Startpunkte | 0 Punkte |
 | Grundpunkte | 10 Punkte pro Sticker, aber nur bei mindestens einer neuen Rasterzelle | offen |
-| Bonus pro neuer Rasterzelle | 1 Punkt | offen |
-| Reine Überklebung ohne neue Zelle | 0 Punkte | offen |
-| Meilensteinboni | 100 / 250 / 500 / 1.000 Punkte bei 25 / 50 / 75 / 100 % | offen |
-| Kostenloser Start-Sticker | `star.svg` | offen |
-| Erster freischaltbarer Sticker | `heart.svg` für 150 Punkte | offen |
-| Zweiter freischaltbarer Sticker | `bolt.svg` für 300 Punkte | offen |
-| Erstes Gadget | +1 m Sticker-Reichweite für 200 Punkte | offen |
-| Zweites Gadget | +25 % Platziergeschwindigkeit für 300 Punkte; technische Umsetzung in Schritt 8 klären | offen |
+| Reine Überklebung ohne neue Zelle | 0 Punkte |
+| Meilensteinboni | 100 / 250 / 500 / 1.000 Punkte bei 25 / 50 / 75 / 100 % |
+| Kostenloser Start-Sticker | `star.svg` |
+| Erster freischaltbarer Sticker | `heart.svg` für 150 Punkte |
+| Zweiter freischaltbarer Sticker | `bolt.svg` für 300 Punkte |
+| Erstes Upgrade | +1 m Sticker-Reichweite für 200 Punkte |
+| Zweites Upgrade | +25 % Platziergeschwindigkeit für 300 Punkte; technische Umsetzung in Schritt 8 klären |
 
 ### 4.3 Offene Entscheidungen in sinnvoller Reihenfolge
 
