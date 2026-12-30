@@ -67,7 +67,7 @@ Fülle die Spalte **„Festlegung“** in den folgenden Tabellen aus. Die Spalte
 | Feld  | Festlegung |
 |---|---|
 | Startpunkte | 0 Punkte |
-| Grundpunkte | 10 Punkte pro Sticker, aber nur bei mindestens einer neuen Rasterzelle | offen |
+| Grundpunkte | 10 Punkte pro Sticker, aber nur bei mindestens einer neuen Rasterzelle |
 | Reine Überklebung ohne neue Zelle | 0 Punkte |
 | Meilensteinboni | 100 / 250 / 500 / 1.000 Punkte bei 25 / 50 / 75 / 100 % |
 | Kostenloser Start-Sticker | `star.svg` |
