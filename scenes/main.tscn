@@ -1,40 +1,42 @@
-[gd_scene load_steps=4 format=3]
+[gd_scene format=3 uid="uid://bwqrjj3klvmsy"]
 
-[ext_resource type="Script" path="res://scripts/main.gd" id="1_main"]
+[ext_resource type="Script" uid="uid://ldxp7h8cbc0y" path="res://scripts/main.gd" id="1_main"]
+[ext_resource type="Resource" uid="uid://dxgap8bh7urw3" path="res://resources/packs/starter_pack.tres" id="2_jyhfs"]
 [ext_resource type="PackedScene" path="res://scenes/level.tscn" id="2_level"]
 [ext_resource type="PackedScene" path="res://scenes/player.tscn" id="3_player"]
 
-[node name="Main" type="Node3D"]
+[node name="Main" type="Node3D" unique_id=1516465961]
 script = ExtResource("1_main")
+starting_pack = ExtResource("2_jyhfs")
 
-[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=157072522]
 
-[node name="Sun" type="DirectionalLight3D" parent="."]
-rotation = Vector3(-0.785398, -0.523599, 0)
+[node name="Sun" type="DirectionalLight3D" parent="." unique_id=1010615242]
+transform = Transform3D(0.86602527, 0.3535535, -0.35355362, 0, 0.7071069, 0.70710665, 0.50000024, -0.6123722, 0.61237246, 0, 0, 0)
 light_energy = 1.2
 shadow_enabled = true
 
-[node name="Level" parent="." instance=ExtResource("2_level")]
+[node name="Level" parent="." unique_id=2053778130 instance=ExtResource("2_level")]
 
-[node name="Stickers" type="Node3D" parent="."]
+[node name="Stickers" type="Node3D" parent="." unique_id=144224425]
 
-[node name="Player" parent="." instance=ExtResource("3_player")]
+[node name="Player" parent="." unique_id=1796488912 instance=ExtResource("3_player")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.05, 4)
 
-[node name="UI" type="CanvasLayer" parent="."]
+[node name="UI" type="CanvasLayer" parent="." unique_id=898072775]
 
-[node name="Instructions" type="Label" parent="UI"]
+[node name="Instructions" type="Label" parent="UI" unique_id=229728079]
 offset_left = 16.0
 offset_top = 16.0
 offset_right = 950.0
 offset_bottom = 48.0
-mouse_filter = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.8)
 theme_override_font_sizes/font_size = 18
-text = "WASD bewegen | Space springen | Maus umsehen | Linksklick kleben | Esc Maus freigeben"
+text = "INSTRUCTIONS"
 
-[node name="Crosshair" type="Label" parent="UI"]
+[node name="Crosshair" type="Label" parent="UI" unique_id=1297359544]
+anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
@@ -43,10 +45,20 @@ offset_left = -20.0
 offset_top = -20.0
 offset_right = 20.0
 offset_bottom = 20.0
-mouse_filter = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.8)
 theme_override_font_sizes/font_size = 24
 text = "+"
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="Points" type="Label" parent="UI" unique_id=1004138942]
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 16.0
+offset_top = -39.0
+offset_right = 74.0
+offset_bottom = -16.0
+grow_vertical = 0
+text = "POINTS"

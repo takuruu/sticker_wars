@@ -1,6 +1,6 @@
 extends CharacterBody3D
 
-signal sticker_requested(hit_position: Vector3, hit_normal: Vector3)
+signal sticker_requested(hit_position: Vector3, hit_normal: Vector3, surface_id: StringName)
 
 @export var move_speed: float = 4.5
 @export var jump_speed: float = 4.8
@@ -57,4 +57,4 @@ func _try_place_sticker() -> void:
 	if body == null or not body.is_in_group("stickable"):
 		return
 
-	sticker_requested.emit(sticker_ray.get_collision_point(), sticker_ray.get_collision_normal())
+	sticker_requested.emit(sticker_ray.get_collision_point(), sticker_ray.get_collision_normal(), body.name)

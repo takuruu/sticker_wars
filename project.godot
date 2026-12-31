@@ -20,6 +20,10 @@ config/icon="res://icon.svg"
 window/size/viewport_width=1280
 window/size/viewport_height=720
 
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/GodotTogether/plugin.cfg")
+
 [input]
 
 move_forward={
@@ -149,6 +153,10 @@ place_sticker={
 "script": null
 )]
 }
+
+[internationalization]
+
+locale/translations=PackedStringArray("res://translations/translations.de.translation", "res://translations/translations.en.translation")
 
 [layer_names]
 

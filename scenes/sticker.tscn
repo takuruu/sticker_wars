@@ -1,13 +1,13 @@
-[gd_scene load_steps=3 format=3]
+[gd_scene format=3 uid="uid://bt7djpvk00j0r"]
 
-[ext_resource type="Script" path="res://scripts/sticker.gd" id="1_sticker"]
+[ext_resource type="Script" uid="uid://dsn2a26bky30g" path="res://scripts/sticker.gd" id="1_sticker"]
 
 [sub_resource type="QuadMesh" id="Quad_sticker"]
 size = Vector2(0.45, 0.45)
 
-[node name="Sticker" type="Node3D"]
+[node name="Sticker" type="Node3D" unique_id=424613138]
 script = ExtResource("1_sticker")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1276721733]
 cast_shadow = 0
 mesh = SubResource("Quad_sticker")

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="StickerPackDefinition" format=3 uid="uid://dxgap8bh7urw3"]
+
+[ext_resource type="Script" uid="uid://cwcse30cxjtud" path="res://scripts/sticker_pack_definition.gd" id="1_t73kq"]
+[ext_resource type="Script" uid="uid://dl5hoaykd64qb" path="res://scripts/sticker_definition.gd" id="2_xgngj"]
+[ext_resource type="Resource" uid="uid://d61xu0qwvpyl" path="res://resources/stickers/star.tres" id="3_xse7l"]
+[ext_resource type="Resource" uid="uid://dioa4tlrdoqqm" path="res://resources/stickers/bolt.tres" id="4_q6sol"]
+[ext_resource type="Resource" uid="uid://6k5hlpgwynbe" path="res://resources/stickers/heart.tres" id="5_wjswf"]
+
+[resource]
+script = ExtResource("1_t73kq")
+pack_id = "starter_pack"
+display_name = "Starter Pack"
+size_class = "small"
+stickers = Array[ExtResource("2_xgngj")]([ExtResource("3_xse7l"), ExtResource("4_q6sol"), ExtResource("5_wjswf")])
+starts_unlocked = true
+metadata/_custom_type_script = "uid://cwcse30cxjtud"

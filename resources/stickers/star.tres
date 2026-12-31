@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="StickerDefinition" format=3 uid="uid://d61xu0qwvpyl"]
+
+[ext_resource type="Script" uid="uid://dl5hoaykd64qb" path="res://scripts/sticker_definition.gd" id="1_xiwui"]
+[ext_resource type="Texture2D" uid="uid://5qesb3g2g818" path="res://assets/stickers/star.svg" id="2_01hmc"]
+
+[resource]
+script = ExtResource("1_xiwui")
+sticker_id = "star"
+display_name = "Star"
+texture = ExtResource("2_01hmc")
+metadata/_custom_type_script = "uid://dl5hoaykd64qb"
